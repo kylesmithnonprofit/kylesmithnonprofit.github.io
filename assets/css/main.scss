@@ -63,6 +63,31 @@
   }
 }
 
+/* Notes: single screenshot (a thin border so white forms don't blend into the page) */
+.note-screenshot img {
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+}
+
+/* Notes: research-style tables (title above, note below, numbers kept on one line) */
+.page__content p.note-table-title {
+  margin-bottom: 0.5em;
+  text-align: center;
+  font-size: 0.85em;
+}
+
+.note-table {
+  td:not(:first-child),
+  th:not(:first-child) {
+    white-space: nowrap;
+  }
+}
+
+.page__content p.note-table-note {
+  margin-top: -0.5em;
+  font-size: 0.75em;
+}
+
 /* Notes: image grid (2 per row, uniform tiles; click a tile for the full image) */
 .note-gallery {
   display: grid;
