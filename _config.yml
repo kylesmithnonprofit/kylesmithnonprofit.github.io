@@ -221,9 +221,9 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
-      comments: true
-      share: true
-      related: true
+      comments: false # Notes stay clean: no comments,
+      share: false    # no "Share On" buttons,
+      related: false  # and no "You May Also Enjoy" box
   # _pages
   - scope:
       path: ""

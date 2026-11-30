@@ -3,10 +3,6 @@ title: "Tracing Private Foundation Grants to Their Recipients"
 date: 2026-11-29
 permalink: /notes/tracing-foundation-grants/
 excerpt: "BY FAR the decision that most perplexes me in how Form 990 and 990-PF are written is not requiring the recipient’s EIN for grants."
-tags:
-  - private foundations
-  - Form 990
-  - data
 ---
 
 In my dissertation, I wanted to split the traditional donations measure we use in the literature (often called direct donations – Part VIII Line 1f) into donation revenue from private foundations and individual donors. Unfortunately, this is not a very simple task. Soapbox time!

@@ -3,9 +3,6 @@ title: "Is being a college professor the best profession for getting a fit off?"
 date: 2026-11-25
 permalink: /notes/fashion-and-academia/
 excerpt: "Being a college professor is appealing for several reasons, but one of them is the freedom it allows in so many aspects of the job, including in how you dress."
-tags:
-  - fashion
-  - teaching
 ---
 
 Being a college professor is appealing for several reasons, but one of them is the freedom it allows in so many aspects of the job, including in how you dress.
