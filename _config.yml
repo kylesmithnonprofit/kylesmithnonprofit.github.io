@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/kyle-smith-6025b642/"
+  linkedin         : "kyle-smith-6025b642" # username only; the sidebar adds the linkedin.com/in/ part
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
