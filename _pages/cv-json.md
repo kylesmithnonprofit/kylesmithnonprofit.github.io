@@ -2,6 +2,7 @@
 layout: archive
 title: "CV"
 permalink: /cv-json/
+description: "Curriculum vitae of Kyle A. Smith, Assistant Professor of Accounting at Mississippi State University. View it here or download the PDF."
 author_profile: false
 redirect_from:
   - /resume-json
