@@ -69,6 +69,14 @@
   border-radius: 4px;
 }
 
+/* Same caption look as the image gallery */
+.note-screenshot figcaption {
+  margin-top: 0.4em;
+  font-size: 0.75em;
+  text-align: center;
+  opacity: 0.8;
+}
+
 /* Notes: research-style tables (title above, note below, numbers kept on one line) */
 .page__content p.note-table-title {
   margin-bottom: 0.5em;
