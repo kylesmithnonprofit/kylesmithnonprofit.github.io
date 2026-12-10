@@ -1,5 +1,5 @@
 ---
-title: "Where Is My Paper? Journal Submission Systems Should Disclose the Timeline"
+title: "Where Is My Paper?"
 date: 2026-12-09
 permalink: /notes/where-is-my-paper/
 excerpt: "I check my journal submissions way too often, and the submission systems journals use provide remarkably little information and are inconsistent in how they report it."
